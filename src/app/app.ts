@@ -1,12 +1,14 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { CatalogoComponent } from './components/catalogo/catalogo'; // Importa tu componente
+
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  standalone: true,
+  imports: [CatalogoComponent], // Lo agregas aquí
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrls: ['./app.css']
 })
-export class App {
-  protected title = 'catalogo-embutidos';
+export class AppComponent {
+  title = 'catalogo-embutidos';
 }

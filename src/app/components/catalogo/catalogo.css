@@ -1,0 +1,217 @@
+.catalogo {
+  text-align: center;
+  padding: 20px;
+
+  h1 {
+    margin-bottom: 20px;
+    color: #fff;
+  }
+  
+}
+h2 {
+   
+    color: #222;
+  }
+h1 {
+
+  color: #fff;
+}
+
+.productos {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 50px;
+
+}
+
+.producto {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+  width: 250px;
+  text-align: center;
+  flex: 1 1 calc(20% - 20px);
+  box-sizing: border-box;
+  transition: transform 0.3s ease;
+
+
+
+  img {
+    width: 50%;
+    border-radius: 10px;
+  }
+
+  h2 {
+    font-size: 18px;
+    margin: 10px 0 5px;
+  }
+
+  p {
+    font-size: 14px;
+    color: #555;
+    min-height: 40px;
+  }
+
+  .precio {
+    display: block;
+    font-weight: bold;
+    color: #27ae60;
+    margin-top: 10px;
+  }
+}
+.producto:hover {
+  transform: scale(1.1); /* Agrandar al pasar el cursor */
+  box-shadow: 0 0 10px rgba(0,0,0,0.3); /* Sombra */
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #B22222;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo img {
+  width: 80px;
+  /* Tamaño máximo del logo */
+  height: 80px;
+  /* Alto fijo */
+  object-fit: cover;
+  /* Recorta sin deformar */
+  border-radius: 50%;
+  /* Lo hace circular */
+  border: 2px solid #ccc;
+}
+
+.nombre-negocio {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav button {
+  background: none;
+  border: none;
+  font-size: 1rem;
+  margin-left: 15px;
+  cursor: pointer;
+}
+
+.nav button:hover {
+  color: #d9534f;
+  /* Cambia el color al pasar el mouse */
+}
+
+.tienda {
+
+
+  h2 {
+
+    color: #fff;
+  }
+}
+
+footer {
+  background: #222;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  position: sticky;
+  bottom: 0;
+
+}
+.quienes-somos-container {
+  background-color: #fff;
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.quienes-somos-container h2 {
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.quienes-somos-container p {
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+.quienes-somos-img {
+  margin-top: 25px;
+}
+
+.quienes-somos-img img {
+  max-width: 100%;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+.contacto-section {
+  max-width: 1000px;
+  margin: auto;
+  padding: 80px 80px;
+  text-align: center;
+}
+
+.contacto-section h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.contacto-section p {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.contacto-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.contacto-form {
+  flex: 1 1 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contacto-form input,
+.contacto-form textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.contacto-form button {
+  background-color: #d35400;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.contacto-form button:hover {
+  background-color: #e67e22;
+}
+
+.contacto-mapa {
+  flex: 1 1 350px;
+}
